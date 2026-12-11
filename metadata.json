@@ -1,0 +1,8 @@
+{
+  "name": "Remix GeminIsland",
+  "description": "Shared 3D voxel island (SalamIsland) celebrating Islamic architecture, live prayer times, halal community spaces, and collaborative voxel building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
